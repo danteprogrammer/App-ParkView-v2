@@ -8,6 +8,7 @@ import android.widget.Button // Importa la clase Button
 import android.widget.TextView // Importa la clase TextView
 import androidx.fragment.app.Fragment
 import androidx.navigation.fragment.findNavController // Importa la clase NavController
+import com.example.parkview.R
 
 class Login : Fragment() {
 
@@ -25,7 +26,7 @@ class Login : Fragment() {
         // Encuentra el botón principal "Iniciar Sesión" (por ahora sin funcionalidad)
         val btnLogin = view.findViewById<Button>(R.id.btn_login)
         btnLogin.setOnClickListener {
-            // Aquí irá la lógica para validar el correo y la contraseña
+            findNavController().navigate(R.id.action_login_to_dashboard)
         }
 
         // Encuentra el texto "¿Olvidaste tu contraseña?" (por ahora sin funcionalidad)

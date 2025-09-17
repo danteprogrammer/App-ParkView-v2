@@ -25,6 +25,9 @@
         <action
             android:id="@+id/action_login_to_register"
             app:destination="@id/register" />
+        <action
+            android:id="@+id/action_login_to_dashboard"
+            app:destination="@id/dashboard" />
     </fragment>
     <fragment
         android:id="@+id/register"
@@ -35,4 +38,26 @@
             android:id="@+id/action_register_to_login"
             app:destination="@id/login" />
     </fragment>
+    <fragment
+        android:id="@+id/dashboard"
+        android:name="com.example.parkview.dashboard"
+        android:label="fragment_dashboard"
+        tools:layout="@layout/fragment_dashboard" >
+        <action
+            android:id="@+id/action_dashboard_to_save_location"
+            app:destination="@id/save_location" />
+        <action
+            android:id="@+id/action_dashboard_to_see_car"
+            app:destination="@id/see_car" />
+    </fragment>
+    <fragment
+        android:id="@+id/save_location"
+        android:name="com.example.parkview.save_location"
+        android:label="fragment_save_location"
+        tools:layout="@layout/fragment_save_location" />
+    <fragment
+        android:id="@+id/see_car"
+        android:name="com.example.parkview.see_car"
+        android:label="fragment_see_car"
+        tools:layout="@layout/fragment_see_car" />
 </navigation>
